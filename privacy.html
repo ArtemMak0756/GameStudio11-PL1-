@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Adrian Zarzycki — mobilne gry na krótkie sesje i spokojny progres</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="icon" type="image/png" href="./images/main-logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Boldonse&family=Coiny&family=Hanalei+Fill&family=Heebo:wght@100..900&family=Holtwood+One+SC&family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Itim&family=Jacques+Francois+Shadow&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kavoon&family=Kumar+One&family=Kumbh+Sans:wght@100..900&family=Laila:wght@300;400;500;600;700&family=Lalezar&family=Limelight&family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Merienda:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oxygen:wght@300;400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rancho&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+  </style>
+</head>
+<body>
+<div class="wrapper">
+
+  <header class="header">
+    <div class="header__wrap">
+
+      <div class="header__brand">
+        <span class="header__name">Adrian Zarzycki</span>
+        <span class="header__meta">Niezależny twórca gier mobilnych</span>
+      </div>
+
+      <nav class="header__menu">
+        <a href="index.html" class="header__item">Strona główna</a>
+        <a href="games.html" class="header__item">Gry</a>
+        <a href="about.html" class="header__item">Studio</a>
+        <a href="FAQ.html" class="header__item">FAQ</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="header__status">
+          <span class="header__dot"></span>
+          Aktywny deweloper
+        </div>
+
+        <button class="header__toggle" aria-label="Menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+  <div class="drawer">
+    <div class="drawer__body">
+
+      <div class="drawer__top">
+        <span class="drawer__brand">Adrian Zarzycki</span>
+        <span class="drawer__desc">Gry idle, casual i platformowe</span>
+      </div>
+
+      <nav class="drawer__nav">
+        <a href="index.html">Strona główna</a>
+        <a href="games.html">Gry</a>
+        <a href="about.html">O studiu</a>
+        <a href="FAQ.html">FAQ</a>
+      </nav>
+
+      <a href="games.html" class="drawer__cta">Zobacz gry</a>
+
+    </div>
+  </div>
+
+  <main>
+    <div class="policy">
+      <div class="policy__container">
+
+        <header class="policy__header">
+          <span class="policy__badge">Dokument prawny</span>
+          <h1 class="policy__title">Polityka prywatności</h1>
+          <p class="policy__updated">Ostatnia aktualizacja: 30.10.2025</p>
+        </header>
+
+        <div class="policy__content">
+
+          <h2>1. Informacje ogólne i administrator danych</h2>
+          <p>
+            Administratorem danych osobowych przetwarzanych w ramach niniejszego serwisu
+            jest Adrian Zarzycki, z siedzibą przy ul. Annopol 2,
+            03-236 Warszawa, Polska
+            (dalej jako „Administrator”, „my”, „Serwis”).
+          </p>
+          <p>
+            Kontakt z Administratorem możliwy jest pod adresami e-mail:
+            heroes@AdrianZarzycki.com oraz AdrianZarzycki@gmail.com.
+            Serwis działa pod adresem AdrianZarzycki.com.
+          </p>
+          <p>
+            We wszystkich sprawach związanych z ochroną danych osobowych
+            można kontaktować się bezpośrednio z Administratorem.
+            W razie potrzeby zostanie wskazana osoba odpowiedzialna
+            za procesy związane z prywatnością.
+          </p>
+
+          <h2>2. Zakres i cel dokumentu</h2>
+          <p>
+            Niniejsza Polityka prywatności opisuje zasady gromadzenia,
+            przetwarzania oraz ochrony danych osobowych użytkowników Serwisu.
+          </p>
+          <p>
+            Polityka obejmuje w szczególności dane przetwarzane w związku z:
+          </p>
+          <ul>
+            <li>korzystaniem z serwisu internetowego i jego podstron,</li>
+            <li>kontaktowaniem się z Administratorem (formularze, e-mail),</li>
+            <li>prezentacją, selekcją i kuracją gier oraz mini-gier,</li>
+            <li>publikacją treści informacyjnych i edukacyjnych dotyczących projektowania gier.</li>
+          </ul>
+          <p>
+            Dokument został sporządzony zgodnie z Rozporządzeniem Parlamentu Europejskiego
+            i Rady (UE) 2016/679 (RODO/GDPR) oraz obowiązującymi przepisami prawa polskiego.
+          </p>
+
+          <h2>3. Podstawy prawne przetwarzania danych</h2>
+          <p>
+            Dane osobowe są przetwarzane zgodnie z obowiązującymi przepisami,
+            w szczególności na podstawie:
+          </p>
+          <ul>
+            <li>
+              art. 6 ust. 1 lit. b RODO – niezbędność do zawarcia lub wykonania umowy
+              na żądanie użytkownika,
+            </li>
+            <li>
+              art. 6 ust. 1 lit. f RODO – prawnie uzasadniony interes Administratora,
+              w tym rozwój Serwisu, zapewnienie bezpieczeństwa i analiza działania,
+            </li>
+            <li>
+              art. 6 ust. 1 lit. a RODO – zgoda użytkownika,
+            </li>
+            <li>
+              art. 6 ust. 1 lit. c RODO – wypełnienie obowiązków prawnych.
+            </li>
+          </ul>
+
+          <h2>4. Cele i zakres przetwarzania danych</h2>
+
+          <h3>4.1. Funkcjonowanie i bezpieczeństwo Serwisu</h3>
+          <p>
+            W celu zapewnienia prawidłowego działania Serwisu
+            mogą być przetwarzane dane techniczne, takie jak
+            skrócony adres IP, identyfikatory przeglądarki lub urządzenia,
+            znaczniki czasu oraz podstawowe logi serwera.
+          </p>
+          <p>
+            Dane te służą do dostarczania treści, zapobiegania nadużyciom,
+            wykrywania nieautoryzowanych prób dostępu
+            oraz zapewnienia stabilności systemu.
+          </p>
+
+          <h3>4.2. Analiza korzystania z Serwisu</h3>
+          <p>
+            Po uprzednim wyrażeniu zgody przez użytkownika
+            mogą być przetwarzane dane statystyczne i zbiorcze,
+            takie jak odwiedzane podstrony, czas trwania sesji
+            oraz interakcje z interfejsem.
+          </p>
+          <p>
+            Dane te nie są wykorzystywane do profilowania
+            i służą wyłącznie poprawie treści oraz doświadczenia użytkownika.
+          </p>
+
+          <h3>4.3. Kontakt i obsługa zapytań</h3>
+          <p>
+            W przypadku kontaktu z Administratorem
+            mogą być przetwarzane dane takie jak imię, nazwisko,
+            adres e-mail oraz treść wiadomości.
+          </p>
+          <p>
+            Dane te są wykorzystywane wyłącznie w celu udzielenia odpowiedzi,
+            przekazania informacji lub oceny potencjalnej współpracy.
+          </p>
+
+          <h3>4.4. Prezentacja gier i treści</h3>
+          <p>
+            Serwis zawiera opisy gier, materiały wizualne oraz recenzje.
+            W tym zakresie wykorzystywane są wyłącznie informacje publicznie dostępne
+            lub materiały przekazane dobrowolnie w ramach współpracy.
+          </p>
+
+          <h3>4.5. Komunikacja marketingowa</h3>
+          <p>
+            Po uzyskaniu odrębnej zgody dane kontaktowe mogą być wykorzystywane
+            do informowania o nowych treściach, wydarzeniach
+            oraz materiałach edukacyjnych.
+          </p>
+
+          <h2>5. Pliki cookie i podobne technologie</h2>
+          <p>
+            Serwis wykorzystuje pliki cookie niezbędne do prawidłowego działania,
+            a po uzyskaniu zgody – także pliki analityczne i marketingowe.
+          </p>
+          <p>
+            Preferencje dotyczące plików cookie mogą być w każdej chwili
+            zmienione za pomocą dostępnych w Serwisie ustawień.
+          </p>
+
+          <h2>6. Udostępnianie danych</h2>
+          <p>
+            Dane osobowe mogą być przekazywane zaufanym podmiotom
+            świadczącym usługi hostingowe, analityczne
+            oraz komunikacyjne.
+          </p>
+          <p>
+            Podmioty te przetwarzają dane wyłącznie na podstawie umów
+            i zgodnie z poleceniami Administratora.
+          </p>
+
+          <h2>7. Przekazywanie danych poza EOG</h2>
+          <p>
+            W przypadku przekazywania danych do państw trzecich
+            odbywa się to zgodnie z RODO,
+            na podstawie standardowych klauzul umownych
+            lub decyzji stwierdzających odpowiedni stopień ochrony.
+          </p>
+
+          <h2>8. Okresy przechowywania danych</h2>
+          <ul>
+            <li>dane techniczne i logi – maksymalnie 12 miesięcy,</li>
+            <li>dane kontaktowe – maksymalnie 24 miesiące,</li>
+            <li>dane marketingowe – do momentu cofnięcia zgody,</li>
+            <li>dane analityczne – zgodnie z zakresem udzielonej zgody.</li>
+          </ul>
+
+          <h2>9. Prawa osób, których dane dotyczą</h2>
+          <p>
+            Każda osoba, której dane są przetwarzane,
+            ma prawo do dostępu do danych, ich sprostowania,
+            usunięcia, ograniczenia przetwarzania,
+            przenoszenia danych, wniesienia sprzeciwu
+            oraz cofnięcia zgody w dowolnym momencie.
+          </p>
+          <p>
+            Przysługuje również prawo wniesienia skargi
+            do właściwego organu ochrony danych osobowych.
+          </p>
+
+          <h2>10. Bezpieczeństwo danych</h2>
+          <p>
+            Administrator stosuje odpowiednie środki techniczne
+            i organizacyjne, w tym szyfrowanie,
+            kontrolę dostępu oraz regularne aktualizacje systemów,
+            w celu ochrony danych osobowych.
+          </p>
+
+          <h2>11. Dane osób niepełnoletnich</h2>
+          <p>
+            Serwis nie jest przeznaczony dla dzieci
+            i świadomie nie gromadzi danych osobowych osób niepełnoletnich.
+            W przypadku wykrycia takich danych zostaną one niezwłocznie usunięte.
+          </p>
+
+          <h2>12. Zautomatyzowane podejmowanie decyzji</h2>
+          <p>
+            Administrator nie stosuje zautomatyzowanego podejmowania decyzji
+            ani profilowania wywołującego skutki prawne dla użytkowników.
+          </p>
+
+          <h2>13. Zmiany w polityce</h2>
+          <p>
+            Polityka prywatności może być aktualizowana
+            w związku z rozwojem Serwisu lub zmianami przepisów prawa.
+            Aktualna wersja jest zawsze publikowana na tej stronie.
+          </p>
+
+          <h2>14. Kontakt</h2>
+          <p>
+            Wszelkie pytania i żądania dotyczące przetwarzania danych osobowych
+            można kierować na adres:
+            heroes@AdrianZarzycki.com
+          </p>
+
+          <p class="policy__footer-note">
+            Dokument obowiązuje od dnia 30.10.2025.
+            Zalecamy regularne sprawdzanie aktualizacji.
+          </p>
+
+        </div>
+
+      </div>
+    </div>
+    <section class="closing">
+      <div class="closing__wrap">
+
+        <div class="closing__panel">
+
+          <div class="closing__top">
+            <span class="closing__label">Adrian Zarzycki</span>
+            <a href="games.html" class="closing__action closing__action--main">
+              Zobacz gry
+            </a>
+          </div>
+
+          <div class="closing__content">
+            <h2 class="closing__headline">
+              Proste do uruchomienia.<br>
+              Przyjemne do powrotu.
+            </h2>
+
+            <p class="closing__desc">
+              Gry tworzone z myślą o krótkich sesjach,
+              które nie wymagają przygotowania ani długiego zaangażowania.
+              Każdy powrót daje wyraźne poczucie postępu
+              i spokojnej satysfakcji.
+            </p>
+          </div>
+
+          <div class="closing__bottom">
+            <a href="contact.html" class="closing__action closing__action--alt">
+              Skontaktuj się
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer__wrap">
+
+      <div class="footer__top">
+
+        <div class="footer__about">
+          <span class="footer__brand">Adrian Zarzycki</span>
+          <p class="footer__text">
+            Niezależny twórca gier mobilnych skupionych
+            na krótkich sesjach, spokojnym tempie
+            i systemach, które dają satysfakcję
+            bez presji czasu.
+          </p>
+          <a href="mailto:contact@adrianzarzycki.dev" class="footer__contact">
+            contact@adrianzarzycki.dev
+          </a>
+        </div>
+
+        <div class="footer__nav">
+
+          <div class="footer__group">
+            <span class="footer__title">Nawigacja</span>
+            <a href="index.html#hero">Start</a>
+            <a href="games.html">Gry</a>
+            <a href="about.html">O twórcy</a>
+            <a href="FAQ.html">FAQ</a>
+          </div>
+
+          <div class="footer__group">
+            <span class="footer__title">Kontakt</span>
+            <a href="contact.html">Napisz wiadomość</a>
+            <a href="contact.html">Współpraca</a>
+            <a href="contact.html">Opinie graczy</a>
+          </div>
+
+          <div class="footer__group">
+            <span class="footer__title">Informacje</span>
+            <a href="privacy.html">Polityka prywatności</a>
+            <a href="terms.html">Warunki korzystania</a>
+            <a href="cookie.html">Pliki cookies</a>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+      <span class="footer__copy">
+        © 2025 Adrian Zarzycki. Wszelkie prawa zastrzeżone.
+      </span>
+        <a href="index.html#hero" class="footer__back">
+          Wróć na górę
+        </a>
+      </div>
+
+    </div>
+  </footer>
+
+</div>
+
+<div class="cookie" id="cookie">
+  <div class="cookie__wrap">
+
+    <div class="cookie__info">
+      <span class="cookie__label">Pliki cookies</span>
+      <p class="cookie__desc">
+        Ta strona korzysta z niezbędnych plików cookies,
+        aby działać poprawnie i płynnie.
+        Dodatkowe cookies mogą być używane wyłącznie
+        w celu ulepszenia komfortu korzystania z serwisu.
+        Szczegóły znajdziesz w
+        <a href="privacy.html">polityce prywatności</a>.
+      </p>
+    </div>
+
+    <div class="cookie__controls">
+      <button class="cookie__action cookie__action--ghost" id="cookiePrefs">
+        Ustawienia
+      </button>
+      <button class="cookie__action cookie__action--outline" id="cookieDecline">
+        Odrzuć
+      </button>
+      <button class="cookie__action cookie__action--main" id="cookieAccept">
+        Akceptuj
+      </button>
+    </div>
+
+  </div>
+</div>
+
+
+<script src="main.js"></script>
+
+</body>
+</html>

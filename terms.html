@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Adrian Zarzycki — mobilne gry na krótkie sesje i spokojny progres</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon" type="image/png" href="./images/main-logo.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Boldonse&family=Coiny&family=Hanalei+Fill&family=Heebo:wght@100..900&family=Holtwood+One+SC&family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Itim&family=Jacques+Francois+Shadow&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kavoon&family=Kumar+One&family=Kumbh+Sans:wght@100..900&family=Laila:wght@300;400;500;600;700&family=Lalezar&family=Limelight&family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Merienda:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oxygen:wght@300;400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rancho&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+    </style>
+</head>
+<body>
+<div class="wrapper">
+
+    <header class="header">
+        <div class="header__wrap">
+
+            <div class="header__brand">
+                <span class="header__name">Adrian Zarzycki</span>
+                <span class="header__meta">Niezależny twórca gier mobilnych</span>
+            </div>
+
+            <nav class="header__menu">
+                <a href="index.html" class="header__item">Strona główna</a>
+                <a href="games.html" class="header__item">Gry</a>
+                <a href="about.html" class="header__item">Studio</a>
+                <a href="FAQ.html" class="header__item">FAQ</a>
+            </nav>
+
+            <div class="header__actions">
+                <div class="header__status">
+                    <span class="header__dot"></span>
+                    Aktywny deweloper
+                </div>
+
+                <button class="header__toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+        </div>
+    </header>
+    <div class="drawer">
+        <div class="drawer__body">
+
+            <div class="drawer__top">
+                <span class="drawer__brand">Adrian Zarzycki</span>
+                <span class="drawer__desc">Gry idle, casual i platformowe</span>
+            </div>
+
+            <nav class="drawer__nav">
+                <a href="index.html">Strona główna</a>
+                <a href="games.html">Gry</a>
+                <a href="about.html">O studiu</a>
+                <a href="FAQ.html">FAQ</a>
+            </nav>
+
+            <a href="games.html" class="drawer__cta">Zobacz gry</a>
+
+        </div>
+    </div>
+
+    <main>
+        <div class="policy">
+            <div class="policy__container">
+
+                <header class="policy__header">
+                    <span class="policy__badge">Dokument prawny</span>
+                    <h1 class="policy__title">Warunki korzystania</h1>
+                    <p class="policy__updated">Ostatnia aktualizacja: 30.10.2025</p>
+                </header>
+
+                <div class="policy__content">
+
+                    <h2>1. Postanowienia ogólne</h2>
+                    <p>
+                        Niniejsze Warunki korzystania określają zasady użytkowania serwisu internetowego
+                        Adrian Zarzycki, prowadzonego przez Adriana Zarzyckiego,
+                        z siedzibą przy ul. Annopol 2, 03-236 Warszawa, Polska
+                        (dalej jako „Serwis”).
+                    </p>
+                    <p>
+                        Kontakt z administratorem Serwisu możliwy jest za pośrednictwem
+                        adresu e-mail: heroes@AdrianZarzycki.com.
+                    </p>
+                    <p>
+                        Korzystanie z Serwisu oznacza akceptację niniejszych Warunków korzystania.
+                        W przypadku braku zgody należy niezwłocznie zaprzestać korzystania z Serwisu.
+                    </p>
+                    <p>
+                        Dokument obowiązuje wszystkich użytkowników Serwisu,
+                        niezależnie od zakresu i sposobu korzystania.
+                    </p>
+
+                    <h2>2. Definicje</h2>
+                    <p>Na potrzeby niniejszych Warunków korzystania przyjmuje się następujące definicje:</p>
+                    <ul>
+                        <li><strong>Użytkownik</strong> – każda osoba fizyczna korzystająca z Serwisu,</li>
+                        <li><strong>Konto</strong> – zbiór danych i funkcji przypisanych Użytkownikowi, o ile taka funkcja jest dostępna,</li>
+                        <li><strong>Treści</strong> – wszelkie materiały publikowane lub udostępniane w Serwisie, w tym teksty, grafiki, materiały wideo, mini-gry, recenzje i komentarze,</li>
+                        <li><strong>Gry</strong> – mini-gry i produkty cyfrowe należące do Adriana Zarzyckiego lub podmiotów trzecich, prezentowane lub linkowane w Serwisie,</li>
+                        <li><strong>Warunki korzystania</strong> – niniejszy dokument wraz z dokumentami powiązanymi.</li>
+                    </ul>
+
+                    <h2>3. Zakres usług i funkcjonalności</h2>
+                    <p>
+                        Serwis stanowi platformę treściową i odkrywczą, której celem jest
+                        kuracja krótkich gier, prezentacja materiałów edukacyjnych
+                        związanych z projektowaniem gier oraz budowanie społeczności
+                        zainteresowanej tą tematyką.
+                    </p>
+                    <p>
+                        Serwis nie jest platformą e-commerce.
+                        Linki prowadzące do zewnętrznych platform, takich jak sklepy z aplikacjami,
+                        mogą kierować do produktów należących do podmiotów trzecich.
+                    </p>
+                    <p>Funkcjonalności Serwisu mogą obejmować w szczególności:</p>
+                    <ul>
+                        <li>prezentację gier i materiałów powiązanych,</li>
+                        <li>galerie multimedialne,</li>
+                        <li>sekcje blogowe lub informacyjne,</li>
+                        <li>formularze kontaktowe,</li>
+                        <li>rankingi, wydarzenia okresowe oraz integracje społecznościowe.</li>
+                    </ul>
+                    <p>
+                        Zakres i dostępność funkcji mogą ulegać zmianom wraz z rozwojem Serwisu.
+                    </p>
+
+                    <h2>4. Konta użytkowników</h2>
+                    <p>
+                        Jeżeli w Serwisie dostępna jest funkcja tworzenia kont,
+                        jej użycie może wymagać podania podstawowych danych
+                        oraz akceptacji niniejszych Warunków korzystania.
+                    </p>
+                    <p>
+                        Użytkownik ponosi odpowiedzialność za zachowanie poufności danych logowania
+                        oraz za wszystkie działania podejmowane w ramach swojego konta.
+                    </p>
+                    <p>
+                        Administrator zastrzega sobie prawo do czasowego zawieszenia
+                        lub trwałego usunięcia konta w przypadku naruszenia
+                        Warunków korzystania, przepisów prawa,
+                        porządku publicznego lub bezpieczeństwa Serwisu.
+                    </p>
+                    <p>
+                        Minimalny wiek wymagany do korzystania z usług wymagających rejestracji
+                        określają obowiązujące przepisy prawa.
+                    </p>
+
+                    <h2>5. Zasady zachowania i publikacji treści</h2>
+                    <p>
+                        Użytkownicy zobowiązani są do korzystania z Serwisu
+                        w sposób zgodny z prawem, zasadami współżycia społecznego
+                        oraz zasadami uczciwego korzystania.
+                    </p>
+                    <p>Zabronione są w szczególności:</p>
+                    <ul>
+                        <li>publikowanie treści niezgodnych z prawem, obraźliwych, obscenicznych lub naruszających prawa osób trzecich,</li>
+                        <li>rozsyłanie spamu, manipulowanie rankingami lub stosowanie oszustw w grach,</li>
+                        <li>podejmowanie prób naruszenia bezpieczeństwa Serwisu,</li>
+                        <li>podszywanie się pod inne osoby lub podmioty.</li>
+                    </ul>
+                    <p>
+                        Administrator ma prawo do edycji, usuwania
+                        lub blokowania treści naruszających Warunki korzystania
+                        lub obowiązujące przepisy.
+                    </p>
+
+                    <h2>6. Prawa własności intelektualnej</h2>
+                    <p>
+                        Wszelkie elementy Serwisu, w tym projekty graficzne,
+                        teksty, logotypy, oprogramowanie i znaki towarowe,
+                        należą do Adriana Zarzyckiego lub odpowiednich licencjodawców.
+                    </p>
+                    <p>
+                        Jakiekolwiek wykorzystanie tych elementów poza dozwolonym zakresem
+                        wymaga uprzedniej pisemnej zgody.
+                    </p>
+                    <p>
+                        Prawa do gier i materiałów należących do podmiotów trzecich
+                        przysługują ich właścicielom.
+                    </p>
+                    <p>
+                        Treści publikowane przez Użytkowników pozostają ich własnością,
+                        jednak Użytkownik udziela Administratorowi
+                        nieodpłatnej, niewyłącznej licencji
+                        na ich prezentację w Serwisie.
+                    </p>
+
+                    <h2>7. Płatności i treści zewnętrzne</h2>
+                    <p>
+                        Serwis nie prowadzi bezpośredniej sprzedaży produktów ani usług.
+                        Ewentualne transakcje realizowane są za pośrednictwem platform zewnętrznych.
+                    </p>
+                    <p>
+                        Administrator nie ponosi odpowiedzialności
+                        za ceny, dostępność, jakość ani obsługę klienta
+                        oferowaną przez podmioty trzecie.
+                    </p>
+
+                    <h2>8. Dostępność i wsparcie</h2>
+                    <p>
+                        Administrator dokłada starań, aby Serwis działał poprawnie
+                        na aktualnych przeglądarkach i urządzeniach.
+                    </p>
+                    <p>
+                        W związku z pracami konserwacyjnymi, aktualizacjami
+                        lub rozwojem Serwisu mogą wystąpić czasowe przerwy w dostępie.
+                    </p>
+                    <p>
+                        Zgłoszenia dotyczące wsparcia można kierować na adres
+                        heroes@AdrianZarzycki.com.
+                    </p>
+
+                    <h2>9. Odpowiedzialność i ograniczenia</h2>
+                    <p>
+                        Serwis udostępniany jest w stanie „tak jak jest”.
+                        Administrator nie gwarantuje nieprzerwanego dostępu
+                        ani przydatności Serwisu do określonego celu.
+                    </p>
+                    <p>
+                        Odpowiedzialność Administratora jest ograniczona
+                        w zakresie dopuszczalnym przez obowiązujące przepisy prawa.
+                    </p>
+
+                    <h2>10. Skargi i kontakt</h2>
+                    <p>
+                        Wszelkie zgłoszenia dotyczące korzystania z Serwisu
+                        lub naruszeń Warunków korzystania
+                        należy kierować na adres heroes@AdrianZarzycki.com.
+                    </p>
+
+                    <h2>11. Zakończenie korzystania z Serwisu</h2>
+                    <p>
+                        Użytkownik może w dowolnym momencie zaprzestać korzystania z Serwisu.
+                        Administrator zastrzega sobie prawo do ograniczenia
+                        lub zakończenia dostępu w przypadku poważnych naruszeń.
+                    </p>
+
+                    <h2>12. Prywatność i pliki cookie</h2>
+                    <p>
+                        Zasady przetwarzania danych osobowych opisane są
+                        w Polityce prywatności.
+                        Informacje dotyczące plików cookie zawarte są
+                        w odrębnym dokumencie.
+                    </p>
+
+                    <h2>13. Prawo właściwe i spory</h2>
+                    <p>
+                        Niniejsze Warunki korzystania oraz korzystanie z Serwisu
+                        podlegają prawu polskiemu,
+                        z zastrzeżeniem bezwzględnie obowiązujących przepisów
+                        dotyczących ochrony konsumentów.
+                    </p>
+
+                    <h2>14. Zmiany Warunków korzystania</h2>
+                    <p>
+                        Administrator zastrzega sobie prawo do wprowadzania zmian
+                        w Warunkach korzystania.
+                        Aktualna wersja dokumentu jest publikowana w Serwisie.
+                    </p>
+
+                    <h2>15. Postanowienia końcowe</h2>
+                    <p>
+                        W sprawach nieuregulowanych niniejszym dokumentem
+                        zastosowanie mają powszechnie obowiązujące przepisy prawa.
+                    </p>
+
+                    <p class="policy__footer-note">
+                        Warunki korzystania obowiązują od dnia 30.10.2025.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+        <section class="closing">
+            <div class="closing__wrap">
+
+                <div class="closing__panel">
+
+                    <div class="closing__top">
+                        <span class="closing__label">Adrian Zarzycki</span>
+                        <a href="games.html" class="closing__action closing__action--main">
+                            Zobacz gry
+                        </a>
+                    </div>
+
+                    <div class="closing__content">
+                        <h2 class="closing__headline">
+                            Proste do uruchomienia.<br>
+                            Przyjemne do powrotu.
+                        </h2>
+
+                        <p class="closing__desc">
+                            Gry tworzone z myślą o krótkich sesjach,
+                            które nie wymagają przygotowania ani długiego zaangażowania.
+                            Każdy powrót daje wyraźne poczucie postępu
+                            i spokojnej satysfakcji.
+                        </p>
+                    </div>
+
+                    <div class="closing__bottom">
+                        <a href="contact.html" class="closing__action closing__action--alt">
+                            Skontaktuj się
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer__wrap">
+
+            <div class="footer__top">
+
+                <div class="footer__about">
+                    <span class="footer__brand">Adrian Zarzycki</span>
+                    <p class="footer__text">
+                        Niezależny twórca gier mobilnych skupionych
+                        na krótkich sesjach, spokojnym tempie
+                        i systemach, które dają satysfakcję
+                        bez presji czasu.
+                    </p>
+                    <a href="mailto:contact@adrianzarzycki.dev" class="footer__contact">
+                        contact@adrianzarzycki.dev
+                    </a>
+                </div>
+
+                <div class="footer__nav">
+
+                    <div class="footer__group">
+                        <span class="footer__title">Nawigacja</span>
+                        <a href="index.html#hero">Start</a>
+                        <a href="games.html">Gry</a>
+                        <a href="about.html">O twórcy</a>
+                        <a href="FAQ.html">FAQ</a>
+                    </div>
+
+                    <div class="footer__group">
+                        <span class="footer__title">Kontakt</span>
+                        <a href="contact.html">Napisz wiadomość</a>
+                        <a href="contact.html">Współpraca</a>
+                        <a href="contact.html">Opinie graczy</a>
+                    </div>
+
+                    <div class="footer__group">
+                        <span class="footer__title">Informacje</span>
+                        <a href="privacy.html">Polityka prywatności</a>
+                        <a href="terms.html">Warunki korzystania</a>
+                        <a href="cookie.html">Pliki cookies</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="footer__bottom">
+      <span class="footer__copy">
+        © 2025 Adrian Zarzycki. Wszelkie prawa zastrzeżone.
+      </span>
+                <a href="index.html#hero" class="footer__back">
+                    Wróć na górę
+                </a>
+            </div>
+
+        </div>
+    </footer>
+
+</div>
+
+<div class="cookie" id="cookie">
+    <div class="cookie__wrap">
+
+        <div class="cookie__info">
+            <span class="cookie__label">Pliki cookies</span>
+            <p class="cookie__desc">
+                Ta strona korzysta z niezbędnych plików cookies,
+                aby działać poprawnie i płynnie.
+                Dodatkowe cookies mogą być używane wyłącznie
+                w celu ulepszenia komfortu korzystania z serwisu.
+                Szczegóły znajdziesz w
+                <a href="privacy.html">polityce prywatności</a>.
+            </p>
+        </div>
+
+        <div class="cookie__controls">
+            <button class="cookie__action cookie__action--ghost" id="cookiePrefs">
+                Ustawienia
+            </button>
+            <button class="cookie__action cookie__action--outline" id="cookieDecline">
+                Odrzuć
+            </button>
+            <button class="cookie__action cookie__action--main" id="cookieAccept">
+                Akceptuj
+            </button>
+        </div>
+
+    </div>
+</div>
+
+
+<script src="main.js"></script>
+
+</body>
+</html>
